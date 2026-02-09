@@ -40,7 +40,7 @@ dependencies {
   implementation("org.jetbrains.kotlin:kotlin-reflect")
 
   // SQLite
-  implementation("org.xerial:sqlite-jdbc:3.47.1.0")
+  implementation("org.xerial:sqlite-jdbc:3.51.1.0")
 
   // Testing
   testImplementation("org.springframework.boot:spring-boot-starter-test")
