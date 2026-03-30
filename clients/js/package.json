@@ -29,6 +29,6 @@
   "author": "pcsalt",
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^5.3.0"
+    "typescript": "^6.0.2"
   }
 }
